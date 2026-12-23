@@ -1,0 +1,2 @@
+6ad5e4e29e0a6d0a94675ee5f5b8df5869ac2dddf5dc4f8a64ce149db2e3d0c7  PortCat-macOS-Universal.zip
+b59aaeb1c706f1f89c0f8afb92806a38814c7be3a4507f858207925620765f1d  PortCat-Windows.zip

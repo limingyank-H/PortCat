@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+build/
+dist/
+out/
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.pfx
+*.p12
+*.cer
+*.key
+*.mobileprovision
+.env
+.env.*
