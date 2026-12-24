@@ -100,7 +100,7 @@ struct QuickPanel: View {
             BrandIcon(side:46).frame(width:37,height:37)
             VStack(alignment:.leading,spacing:3) {
                 HStack(spacing:6) {
-                    Text("PortCat").font(.system(size:15,weight:.bold))
+                    Text("PortLamp").font(.system(size:15,weight:.bold))
                     if state.lastUpdate != nil && state.scanError == nil {
                         Text("\(state.productCount)").monospacedDigit().font(.system(size:12,weight:.semibold))
                             .foregroundStyle(accent)
@@ -198,7 +198,7 @@ struct QuickPanel: View {
                     Toggle("每 15 秒刷新",isOn:$state.automatic)
                         .toggleStyle(QuickSwitch()).font(.system(size:11.5)).foregroundStyle(.secondary)
                     Divider().frame(height:15)
-                    ShortcutButton(symbol:"power",title:"退出 PortCat，保留运行中的服务",run:quit)
+                    ShortcutButton(symbol:"power",title:"退出 PortLamp，保留运行中的服务",run:quit)
                 }.padding(.leading,16).padding(.trailing,11).frame(height:44)
             }
         }.frame(width:Self.width).fixedSize(horizontal:true,vertical:true)

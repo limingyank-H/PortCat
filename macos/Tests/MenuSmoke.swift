@@ -59,7 +59,7 @@ final class MenuSmoke {
         check(bar.item.button?.image?.isTemplate == true && bar.item.button?.title == String(state.productCount),"菜单栏模板图标和开发服务计数")
         check(bar.item.button?.window != nil,"系统菜单栏已接收按钮")
         let shortcuts = bar.secondaryMenu().items.map(\.title)
-        check(shortcuts.contains("立即刷新") && shortcuts.contains("退出 PortCat") && shortcuts.contains("打开主窗口"),"右键菜单和退出入口")
+        check(shortcuts.contains("立即刷新") && shortcuts.contains("退出 PortLamp") && shortcuts.contains("打开主窗口"),"右键菜单和退出入口")
         bar.item.button?.performClick(nil)
         later(0.65) {
             self.check(self.bar.popover.isShown && self.state.quickShowing,"点击图标打开快捷面板")

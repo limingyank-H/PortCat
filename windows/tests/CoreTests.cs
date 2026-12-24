@@ -8,7 +8,7 @@ using System.IO;
 using System.Threading;
 #endif
 
-namespace PortCat {
+namespace PortLamp {
     static class CoreTests {
         static int passed;
         static void Check(bool ok,string label) {
@@ -87,7 +87,7 @@ namespace PortCat {
         }
 #if WINDOWS
         static void Fixture(string python) {
-            var path=Directory.CreateDirectory(Path.Combine(Path.GetTempPath(),"PortCat-Test-"+Guid.NewGuid().ToString("N")));
+            var path=Directory.CreateDirectory(Path.Combine(Path.GetTempPath(),"PortLamp-Test-"+Guid.NewGuid().ToString("N")));
             try {
                 using(var child=Process.Start(new ProcessStartInfo(python,"-B -m http.server 0 --bind 127.0.0.1") {
                     WorkingDirectory=path.FullName,UseShellExecute=false,CreateNoWindow=true

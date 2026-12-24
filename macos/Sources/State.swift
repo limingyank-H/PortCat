@@ -39,7 +39,7 @@ final class ServiceStore: ObservableObject {
     var menuSummary: String {
         menuServices.map { "\($0.name) · \($0.process.portText) · \($0.duration(now))" }.joined(separator:"\n")
     }
-    private let queue = DispatchQueue(label: "io.github.portcat.work", qos: .userInitiated)
+    private let queue = DispatchQueue(label: "io.github.portlamp.work", qos: .userInitiated)
     private var toastToken = UUID()
     var productCount: Int { all.filter(\.product).count }
     var now: Date { lastUpdate ?? Date() }

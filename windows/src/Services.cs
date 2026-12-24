@@ -6,7 +6,7 @@ using System.Net;
 using System.Net.Sockets;
 using System.Text.RegularExpressions;
 
-namespace PortCat
+namespace PortLamp
 {
     internal sealed class Endpoint
     {

@@ -8,6 +8,6 @@ if not exist "%CSC%" (
     exit /b 1
 )
 if not exist build mkdir build
-"%CSC%" /nologo /noconfig /codepage:65001 /target:winexe /platform:anycpu /optimize+ /win32manifest:windows\PortCat.manifest /win32icon:assets\PortCat.ico /out:build\PortCat.exe /reference:System.dll,System.Core.dll,System.Drawing.dll,System.Windows.Forms.dll,System.Management.dll,System.Xml.dll windows\src\*.cs
+"%CSC%" /nologo /noconfig /codepage:65001 /target:winexe /platform:anycpu /optimize+ /win32manifest:windows\PortLamp.manifest /win32icon:assets\PortLamp.ico /out:build\PortLamp.exe /reference:System.dll,System.Core.dll,System.Drawing.dll,System.Windows.Forms.dll,System.Management.dll,System.Xml.dll windows\src\*.cs
 if errorlevel 1 exit /b 1
-echo Built build\PortCat.exe
+echo Built build\PortLamp.exe

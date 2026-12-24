@@ -6,13 +6,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     var window: NSWindow!
     var menuBar: ServiceMenuBar!
     private var terminating = false
-    let title = "PortCat"
+    let title = "PortLamp"
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         let rect = NSRect(x: 0, y: 0, width: 958, height: 635)
         window = NSWindow(contentRect: rect, styleMask: [.titled,.closable,.miniaturizable,.resizable],
                           backing: .buffered, defer: false)
-        if let icon = Bundle.main.url(forResource:"PortCat",withExtension:"icns") {
+        if let icon = Bundle.main.url(forResource:"PortLamp",withExtension:"icns") {
             NSApp.applicationIconImage = NSImage(contentsOf:icon)
         }
         window.title = title
@@ -39,7 +39,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         state.refresh()
         MenuSmoke.shared.begin(self)
         #else
-        window.setFrameAutosaveName("PortCatWindow")
+        window.setFrameAutosaveName("PortLampWindow")
         showWindow()
         #endif
         #endif

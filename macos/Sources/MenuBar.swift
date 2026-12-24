@@ -17,7 +17,7 @@ final class ServiceMenuBar: NSObject, NSPopoverDelegate {
         self.state = state
         self.showMain = showMain
         super.init()
-        item.autosaveName = "PortCatCounter"
+        item.autosaveName = "PortLampCounter"
         if let button = item.button {
             button.image = StatusGlyph.lantern()
             button.imagePosition = .imageLeading
@@ -72,8 +72,8 @@ final class ServiceMenuBar: NSObject, NSPopoverDelegate {
             text = "\(state.productCount) 个开发服务 · " + clockFormatter.string(from:date) +
                 (state.automatic ? " 更新" : " 更新，已暂停自动刷新")
         } else { text = "正在扫描本机服务…" }
-        button.toolTip = "PortCat · " + text + "\n点击查看服务，右键打开快捷菜单"
-        button.setAccessibilityLabel("PortCat，" + text)
+        button.toolTip = "PortLamp · " + text + "\n点击查看服务，右键打开快捷菜单"
+        button.setAccessibilityLabel("PortLamp，" + text)
     }
     @objc func clicked(_ sender: NSStatusBarButton) {
         let event = NSApp.currentEvent
@@ -147,7 +147,7 @@ final class ServiceMenuBar: NSObject, NSPopoverDelegate {
         popup.addItem(.separator())
         command("每 15 秒自动刷新","",#selector(toggleAutomatic)).state = state.automatic ? .on : .off
         popup.addItem(.separator())
-        _ = command("退出 PortCat","power",#selector(quitApp),"q")
+        _ = command("退出 PortLamp","power",#selector(quitApp),"q")
         return popup
     }
     @objc func revealWindow() { dismiss(); showMain() }

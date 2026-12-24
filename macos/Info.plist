@@ -5,11 +5,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>zh_CN</string>
 	<key>CFBundleDisplayName</key>
-	<string>PortCat</string>
+	<string>PortLamp</string>
 	<key>CFBundleExecutable</key>
-	<string>PortCat</string>
+	<string>PortLamp</string>
 	<key>CFBundleIconFile</key>
-	<string>PortCat</string>
+	<string>PortLamp</string>
 	<key>CFBundleIdentifier</key>
 	<string>io.github.limingyank-h.PortCat</string>
 	<key>CFBundleLocalizations</key>
@@ -17,13 +17,13 @@
 		<string>zh_CN</string>
 	</array>
 	<key>CFBundleName</key>
-	<string>PortCat</string>
+	<string>PortLamp</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.1.1</string>
+	<string>0.2.0</string>
 	<key>CFBundleVersion</key>
-	<string>2</string>
+	<string>3</string>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.utilities</string>
 	<key>LSMinimumSystemVersion</key>
@@ -31,7 +31,7 @@
 	<key>NSHighResolutionCapable</key>
 	<true/>
 	<key>NSHumanReadableCopyright</key>
-	<string>PortCat · 仅在本机统计当前用户的服务。</string>
+	<string>PortLamp · 仅在本机统计当前用户的服务。</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 	<key>NSSupportsAutomaticTermination</key>

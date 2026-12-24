@@ -34,7 +34,7 @@ enum Stop {
         }
         let latest = try Discovery.listeners()
         if latest.contains(where: { $0.pid == pid && !$0.endpoints.isDisjoint(with:target.process.endpoints) }) {
-            throw Notice("已请求退出，但地址仍在监听。PortCat 不会强制结束进程。")
+            throw Notice("已请求退出，但地址仍在监听。PortLamp 不会强制结束进程。")
         }
         if latest.contains(where: { !Set($0.ports).isDisjoint(with:target.process.ports) }) {
             throw Notice("原进程已不再监听，另一个进程在用相同端口。请确认服务是否自动重启。")

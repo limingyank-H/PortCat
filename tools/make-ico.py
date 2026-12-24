@@ -2,7 +2,7 @@
 from pathlib import Path
 from struct import pack
 root = Path(__file__).resolve().parent.parent
-slots = root / 'build' / 'PortCat.iconset'
+slots = root / 'build' / 'PortLamp.iconset'
 parts = [(size,(slots / f'icon_{base}x{base}{scale}.png').read_bytes())
          for size,base,scale in [(16,16,''), (32,32,''), (64,32,'@2x'), (128,128,''), (256,256,'')]]
 offset = 6 + 16 * len(parts)
@@ -11,4 +11,4 @@ for size,data in parts:
     assert data.startswith(b'\x89PNG\r\n\x1a\n') and int.from_bytes(data[16:20],'big') == size
     entries.extend(pack('<BBBBHHII',size % 256,size % 256,0,0,1,32,len(data),offset))
     offset += len(data)
-(root / 'assets' / 'PortCat.ico').write_bytes(entries+b''.join(data for _,data in parts))
+(root / 'assets' / 'PortLamp.ico').write_bytes(entries+b''.join(data for _,data in parts))

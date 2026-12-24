@@ -8,7 +8,7 @@ using System.Runtime.InteropServices;
 using System.Security.Principal;
 using System.Text;
 
-namespace PortCat
+namespace PortLamp
 {
     // All discovery uses local OS metadata. No port probes, remote WMI or HTTP.
     internal static class Native

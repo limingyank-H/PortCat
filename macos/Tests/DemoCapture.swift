@@ -4,7 +4,7 @@ import AppKit
 import SwiftUI
 
 /// This target deliberately skips scanning and uses fictional project names,
-/// PIDs, paths and runtimes for all screenshots published with PortCat.
+/// PIDs, paths and runtimes for all screenshots published with PortLamp.
 enum DemoCapture {
     static func sample(_ name:String,_ exe:String,_ args:[String],_ port:Int,_ minutes:Int,_ mb:Double) -> Service {
         let pid=Int32(10000+port)

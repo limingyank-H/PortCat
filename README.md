@@ -1,24 +1,24 @@
 <div align="center">
-  <img src="assets/PortCat.png" width="104" alt="PortCat 提灯图标">
-  <h1>PortCat · 本机服务管家</h1>
-  <p>关掉浏览器之后，还有哪些 Demo 在跑？</p>
-  <p><strong><a href="https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-macOS-Universal.zip">下载 macOS 版</a></strong>　·　<strong><a href="https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-Windows.zip">下载 Windows 版</a></strong>　·　<a href="downloads/SHA256SUMS.txt">校验值</a>　·　<a href="README.en.md">English</a></p>
+  <img src="assets/PortLamp.png" width="104" alt="PortLamp 提灯图标">
+  <h1>PortLamp · 还亮着</h1>
+  <p>网页关了，还有哪些工具开着？</p>
+  <p><strong><a href="downloads/PortLamp-macOS-Universal.zip?raw=true">下载 macOS 版</a></strong>　·　<strong><a href="downloads/PortLamp-Windows.zip?raw=true">下载 Windows 版</a></strong>　·　<a href="downloads/SHA256SUMS.txt">校验值</a>　·　<a href="README.en.md">English</a></p>
 </div>
 
-PortCat 把电脑上仍在运行的网页预览、开发服务器和本地看板列在一起。你可以按项目名称或端口找到它们、重新打开网页，或在确认测试已经结束后停止受支持的预览进程。**不需要注册，不用接入项目，也不用让 PortCat 帮你启动服务。**
+PortLamp 把电脑上仍在运行的网页预览、开发服务器和本地看板列在一起。你可以按项目名称或端口找到它们、重新打开网页，或在确认测试已经结束后停止受支持的预览进程。**不需要注册，不用接入项目，也不用让 PortLamp 帮你启动服务。**
 
-![PortCat 在 macOS 上显示五个示例服务，包含名称、地址、已运行时间、内存和操作](docs/images/macos.png)
+![PortLamp 在 macOS 上显示五个示例服务，包含名称、地址、已运行时间、内存和操作](docs/images/macos.png)
 
 上图是 macOS 实际界面，使用虚构的项目数据。Windows 版采用原生表格和通知区域菜单，界面为简体中文。
 
 ## 下载安装
 
-**v0.1.1 公开测试版**　直接下载下表中的 ZIP 即可。GitHub 的「Code → Download ZIP」包含整个项目源码。
+**v0.2.0 公开测试版**　直接下载下表中的 ZIP 即可。GitHub 的「Code → Download ZIP」包含整个项目源码。
 
 | 系统 | 下载 | 启动方法 |
 | --- | --- | --- |
-| macOS 14 或更新版本，Intel 与 Apple 芯片 | [PortCat-macOS-Universal.zip](https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-macOS-Universal.zip) | 解压，把 `PortCat.app` 拖进「应用程序」，双击打开 |
-| Windows 10 / 11，.NET Framework 4.8 或更新的 4.x 版本 | [PortCat-Windows.zip](https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-Windows.zip) | 右键「全部解压」，打开文件夹，双击 `PortCat.exe` |
+| macOS 14 或更新版本，Intel 与 Apple 芯片 | [PortLamp-macOS-Universal.zip](downloads/PortLamp-macOS-Universal.zip?raw=true) | 解压，把 `PortLamp.app` 拖进「应用程序」，双击打开 |
+| Windows 10 / 11，.NET Framework 4.8 或更新的 4.x 版本 | [PortLamp-Windows.zip](downloads/PortLamp-Windows.zip?raw=true) | 右键「全部解压」，打开文件夹，双击 `PortLamp.exe` |
 
 如果下载没有开始，可进入 [下载目录](downloads) 选择 ZIP，再点 **Download raw file**。Windows 提示缺少运行库时，请从 [微软官网](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net48) 下载运行时。使用客户端不需要安装 Node.js、Python 或编译工具。
 
@@ -26,10 +26,10 @@ PortCat 把电脑上仍在运行的网页预览、开发服务器和本地看板
 
 ## 第一次使用
 
-1. **找到服务。** 打开 PortCat，默认按进程运行时长排序。试着搜索 `5173` 或 `Vite`。漏掉的项目可以在「其他监听」里按端口查找。
+1. **找到服务。** 打开 PortLamp，默认按进程运行时长排序。试着搜索 `5173` 或 `Vite`。漏掉的项目可以在「其他监听」里按端口查找。
 2. **确认是哪一个。** 查看名称、启动入口、端口、PID 和启动时间。点「打开」或「打开网页」在浏览器查看。只需要发链接时点「复制地址」。`127.0.0.1` 和 `[::1]` 只能在运行服务的电脑上访问。
-3. **收起窗口。** 关掉主窗口，PortCat 仍在菜单栏或通知区域工作。数字表示识别到的开发服务进程数，不受搜索和筛选影响。默认每 15 秒更新一次，可手动刷新或暂停。
-4. **用完再停。** 确认文件已保存、没有任务在处理，再选择「停止」或「结束进程」。核对名称、端口和 PID 后确认。只想关掉 PortCat，选择「退出 PortCat」即可，原来的服务会保留。
+3. **收起窗口。** 关掉主窗口，PortLamp 仍在菜单栏或通知区域工作。数字表示识别到的开发服务进程数，不受搜索和筛选影响。默认每 15 秒更新一次，可手动刷新或暂停。
+4. **用完再停。** 确认文件已保存、没有任务在处理，再选择「停止」或「结束进程」。核对名称、端口和 PID 后确认。只想关掉 PortLamp，选择「退出 PortLamp」即可，原来的服务会保留。
 
 ### Mac 菜单栏与 Windows 通知区域
 
@@ -58,11 +58,11 @@ PortCat 把电脑上仍在运行的网页预览、开发服务器和本地看板
 
 **为什么网页还开着，列表却是空的？**
 
-PortCat 检查当前用户在这台电脑上的 TCP 监听。直接打开的 HTML、远程网址、已停止的服务、仅用 UDP 或 Unix 套接字的程序都可能不在列表里。Docker、WSL、开发工具代理和权限受限的进程可能只显示转发程序或无法识别。数字 `0` 表示没有识别到开发服务，`!` 表示扫描出错。
+PortLamp 检查当前用户在这台电脑上的 TCP 监听。直接打开的 HTML、远程网址、已停止的服务、仅用 UDP 或 Unix 套接字的程序都可能不在列表里。Docker、WSL、开发工具代理和权限受限的进程可能只显示转发程序或无法识别。数字 `0` 表示没有识别到开发服务，`!` 表示扫描出错。
 
 **为什么点击打开会显示 404？**
 
-PortCat 根据本机监听地址生成根地址。某些应用使用 HTTPS 或自定义路径，可能要改用启动终端里的完整链接。PortCat 不会为了识别页面而逐个访问端口。
+PortLamp 根据本机监听地址生成根地址。某些应用使用 HTTPS 或自定义路径，可能要改用启动终端里的完整链接。PortLamp 不会为了识别页面而逐个访问端口。
 
 **为什么停止后又出现了？**
 
@@ -70,7 +70,7 @@ PortCat 根据本机监听地址生成根地址。某些应用使用 HTTPS 或�
 
 **想试一下又没有现成的项目？**
 
-如果已经安装 Python 3，可以在一个空文件夹中运行下方命令。用 PortCat 找到端口 `8760`，打开页面，关闭网页后再停止服务。也可以在原终端按 `Ctrl+C`。
+如果已经安装 Python 3，可以在一个空文件夹中运行下方命令。用 PortLamp 找到端口 `8760`，打开页面，关闭网页后再停止服务。也可以在原终端按 `Ctrl+C`。
 
 ```bash
 # macOS
@@ -82,11 +82,11 @@ py -m http.server 8760 --bind 127.0.0.1
 
 **怎么更新或卸载？**
 
-先从菜单栏或通知区域退出 PortCat。更新时替换应用，卸载时移除应用或解压文件夹。PortCat 不添加开机自启项，不要求管理员权限。
+先从菜单栏或通知区域退出 PortLamp。更新时替换应用，卸载时移除应用或解压文件夹。PortLamp 不添加开机自启项，不要求管理员权限。
 
 ## 隐私与反馈
 
-扫描在本机完成。为识别服务，PortCat 读取监听端口、进程信息及部分开发运行时的启动参数。它不保存完整命令行、不上传进程清单、不开新监听端口。只有用户选择「打开」时才交给默认浏览器访问页面。
+扫描在本机完成。为识别服务，PortLamp 读取监听端口、进程信息及部分开发运行时的启动参数。它不保存完整命令行、不上传进程清单、不开新监听端口。只有用户选择「打开」时才交给默认浏览器访问页面。
 
 [构建与验证记录](docs/BUILD.md) · [反馈问题](https://github.com/limingyank-H/PortCat/issues) · [MIT 许可证](LICENSE)
 

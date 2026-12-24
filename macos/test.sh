@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-cache="${PORTCAT_MODULE_CACHE:-$PWD/build/modules}"
+cache="${PORTLAMP_MODULE_CACHE:-$PWD/build/modules}"
 mkdir -p "$cache" build
 compiler=(/usr/bin/swiftc -module-cache-path "$cache" -target "$(uname -m)-apple-macosx14.0" -whole-module-optimization)
 case "${1:-}" in

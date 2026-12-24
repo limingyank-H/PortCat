@@ -69,7 +69,7 @@ private struct Header: View {
             HStack(spacing: 12) {
                 BrandIcon(side: 54).frame(width: 44, height: 44)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("PortCat").font(.system(size: 21, weight: .bold))
+                    Text("PortLamp · 还亮着").font(.system(size: 21, weight: .bold))
                     HStack(spacing: 5) {
                         Circle().fill(store.scanError != nil ? .orange : (store.lastUpdate == nil ? .secondary : mint)).frame(width: 7,height: 7)
                         if store.scanError != nil { Text("扫描未完成，以下为上次结果") }
@@ -353,5 +353,5 @@ struct Content: View {
 }
 
 extension Notification.Name {
-    static let focusSearch = Notification.Name("io.github.portcat.search")
+    static let focusSearch = Notification.Name("io.github.portlamp.search")
 }

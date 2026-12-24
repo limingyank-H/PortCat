@@ -4,11 +4,11 @@ import AppKit
 struct BrandIcon: View {
     let side: CGFloat
     private static let image: NSImage = {
-        if let url = Bundle.main.url(forResource: "PortCat", withExtension: "icns"),
+        if let url = Bundle.main.url(forResource: "PortLamp", withExtension: "icns"),
            let image = NSImage(contentsOf: url) { return image }
         #if WINDOW_TEST || MENU_TEST || VISUAL_CHECK
-        if let image = NSImage(contentsOfFile: "build/PortCat.app/Contents/Resources/PortCat.icns") { return image }
-        if let image = NSImage(contentsOfFile: "assets/PortCat.png") { return image }
+        if let image = NSImage(contentsOfFile: "build/PortLamp.app/Contents/Resources/PortLamp.icns") { return image }
+        if let image = NSImage(contentsOfFile: "assets/PortLamp.png") { return image }
         #endif
         return NSApp.applicationIconImage
     }()
@@ -50,7 +50,7 @@ enum StatusGlyph {
             return true
         }
         image.isTemplate = true
-        image.accessibilityDescription = "PortCat"
+        image.accessibilityDescription = "PortLamp"
         return image
     }
 }

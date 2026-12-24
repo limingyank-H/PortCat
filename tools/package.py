@@ -6,13 +6,16 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 out = Path("downloads")
 out.mkdir(exist_ok=True)
-mac = out / "PortCat-macOS-Universal.zip"
-win = out / "PortCat-Windows.zip"
+mac = out / "PortLamp-macOS-Universal.zip"
+win = out / "PortLamp-Windows.zip"
 shutil.copyfile(Path("build") / mac.name, mac)
 with ZipFile(win, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
-    z.write("build/PortCat.exe", "PortCat/PortCat.exe")
-    z.write("LICENSE", "PortCat/LICENSE.txt")
-    z.writestr("PortCat/START.txt",Path("windows/START.txt").read_text(encoding="utf8").replace("\n","\r\n").encode("utf-8-sig"))
+    z.write("build/PortLamp.exe", "PortLamp/PortLamp.exe")
+    z.write("LICENSE", "PortLamp/LICENSE.txt")
+    z.writestr("PortLamp/START.txt",Path("windows/START.txt").read_text(encoding="utf8").replace("\n","\r\n").encode("utf-8-sig"))
+# Compatibility for direct downloads shared before the rebrand.
+for package in (mac,win):
+    shutil.copyfile(package, out / package.name.replace("PortLamp-", "PortCat-"))
 lines = []
 for path in (mac, win):
     with ZipFile(path) as z:

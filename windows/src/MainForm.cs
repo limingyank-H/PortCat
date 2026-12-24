@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Timer = System.Windows.Forms.Timer;
 
-namespace PortCat
+namespace PortLamp
 {
     internal sealed class MainForm : Form
     {
@@ -40,7 +40,7 @@ namespace PortCat
         internal MainForm(EventWaitHandle wakeEvent)
         {
             wake=wakeEvent;
-            Text="PortCat  ·  本机服务";
+            Text="PortLamp · 还亮着";
             AutoScaleMode=AutoScaleMode.None;
             StartPosition=FormStartPosition.CenterScreen;
             Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
@@ -57,7 +57,7 @@ namespace PortCat
             SetupGrid();
             Controls.Add(grid); Controls.Add(top); Controls.Add(bottom);
             top.Controls.Add(new PictureBox{Image=Icon.ToBitmap(),Bounds=R(0,17,52,52),SizeMode=PictureBoxSizeMode.Zoom});
-            top.Controls.Add(new Label{Text="PortCat",Font=new Font("Segoe UI",17,FontStyle.Bold),Bounds=R(61,12,200,36)});
+            top.Controls.Add(new Label{Text="PortLamp",Font=new Font("Segoe UI",17,FontStyle.Bold),Bounds=R(61,12,200,36)});
             summary.SetBounds(Px(63),Px(48),top.Width-Px(208),Px(26));
             summary.ForeColor=muted; summary.Text="正在读取本机服务…"; summary.AutoEllipsis=true;
             summary.Anchor=AnchorStyles.Top|AnchorStyles.Left|AnchorStyles.Right;
@@ -72,7 +72,7 @@ namespace PortCat
             top.Controls.Add(search);
             SendMessage(search.Handle,0x1501,new IntPtr(1),"搜索名称、端口或 PID");
             status.SetBounds(0,Px(10),bottom.Width-Px(377),Px(24)); status.AutoEllipsis=true;
-            status.ForeColor=muted; status.Text="关闭窗口后，PortCat 会保留在通知区域。";
+            status.ForeColor=muted; status.Text="关闭窗口后，PortLamp 会保留在通知区域。";
             status.Anchor=AnchorStyles.Left|AnchorStyles.Right|AnchorStyles.Top;
             bottom.Controls.Add(status);
             auto.Text="每 15 秒刷新"; auto.Checked=true; auto.Bounds=R(0,35,170,27);
@@ -88,7 +88,7 @@ namespace PortCat
             search.TextChanged+=(s,e)=>Render(); auto.CheckedChanged+=(s,e)=>{ SetBadge(); if(auto.Checked) RefreshList(); };
             details.Click+=(s,e)=>ShowDetails(Selected);
             copy.Click+=(s,e)=>CopyAddress(Selected); browse.Click+=(s,e)=>Visit(Selected); stop.Click+=(s,e)=>Confirm(Selected);
-            tray.Text="PortCat"; tray.MouseClick+=TrayClick;
+            tray.Text="PortLamp"; tray.MouseClick+=TrayClick;
             SetBadge(); tray.Visible=true;
             timer.Tick+=(s,e)=>{ if (auto.Checked) RefreshList(); };
             wakeTimer.Tick+=(s,e)=>{ if(wake.WaitOne(0)) ShowMain(); };
@@ -219,7 +219,7 @@ namespace PortCat
                 var prev=badge; badge=Tray.Draw(number,!auto.Checked); tray.Icon=badge; badgeKey=key;
                 if(prev!=null) prev.Dispose();
             }
-            tray.Text="PortCat · "+(failed?"扫描失败":!updated.HasValue?"正在扫描":count+" 个开发服务")+
+            tray.Text="PortLamp · "+(failed?"扫描失败":!updated.HasValue?"正在扫描":count+" 个开发服务")+
                 (auto.Checked?"":" · 已暂停")+" · 点击查看";
         }
         void KeysDown(object sender,KeyEventArgs e)
@@ -258,7 +258,7 @@ namespace PortCat
             if(!s.CanStop) text+="\n这个进程只供查看，可在原终端或应用中关闭。";
             MessageBox.Show(text,"服务详情",MessageBoxButtons.OK,MessageBoxIcon.Information);
         }
-        void Error(string message) { MessageBox.Show(message,"PortCat",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
+        void Error(string message) { MessageBox.Show(message,"PortLamp",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
         async void Visit(Service s)
         {
             if(s==null || s.Url==null || acting || failed) return;
@@ -274,7 +274,7 @@ namespace PortCat
             try {
                 string note="结束「"+s.Label+"」？\n\n端口 "+s.PortText+"   ·   PID "+s.Pid+"   ·   已运行 "+s.Duration+
                     "\n\nWindows 将直接结束这个进程，未保存的工作可能丢失。请先确认测试已经完成。";
-                if(MessageBox.Show(note,"PortCat · 确认结束",MessageBoxButtons.YesNo,
+                if(MessageBox.Show(note,"PortLamp · 确认结束",MessageBoxButtons.YesNo,
                     MessageBoxIcon.Warning,MessageBoxDefaultButton.Button2)!=DialogResult.Yes) return;
                 status.Text="正在复核进程和连接…";
                 await Task.Run(()=>Native.Stop(s));
@@ -296,7 +296,7 @@ namespace PortCat
             if (popup.Visible) { popup.Close();return; }
             while(popup.Items.Count!=0) { var old=popup.Items[0]; popup.Items.RemoveAt(0); old.Dispose(); }
             var dev=services.Where(s=>s.Product).OrderBy(x=>x.Started).ToArray();
-            popup.Items.Add(Item("打开 PortCat   ·   "+dev.Length+" 个开发服务",ShowMain,true));
+            popup.Items.Add(Item("打开 PortLamp   ·   "+dev.Length+" 个开发服务",ShowMain,true));
             if(failed) popup.Items.Add(Item("扫描失败，显示上次结果",null,false));
             if(e.Button==MouseButtons.Left)
             {
@@ -319,7 +319,7 @@ namespace PortCat
             var poll=Item("每 15 秒自动刷新",()=>auto.Checked=!auto.Checked,true);
             poll.Checked=auto.Checked; popup.Items.Add(poll);
             popup.Items.Add(new ToolStripSeparator());
-            popup.Items.Add(Item("退出 PortCat",ExitApp,true));
+            popup.Items.Add(Item("退出 PortLamp",ExitApp,true));
             popup.Show(Cursor.Position,ToolStripDropDownDirection.AboveLeft);
             if(auto.Checked) RefreshList();
         }
