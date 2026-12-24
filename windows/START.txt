@@ -6,4 +6,4 @@ PortLamp 0.2.0 · Windows 公开测试版
 4. 「结束进程」会直接结束对应的本机预览，未保存的工作可能丢失。请先保存并关闭预览页面。退出 PortLamp 不会停止服务。
 
 这个版本没有发布者证书。请从下方仓库核对来源和 SHA-256，无法确认时请勿运行。
-https://github.com/limingyank-H/PortCat
+https://github.com/limingyank-H/PortLamp

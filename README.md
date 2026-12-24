@@ -2,7 +2,7 @@
   <img src="assets/PortLamp.png" width="104" alt="PortLamp 提灯图标">
   <h1>PortLamp · 还亮着</h1>
   <p>网页关了，还有哪些工具开着？</p>
-  <p><strong><a href="downloads/PortLamp-macOS-Universal.zip?raw=true">下载 macOS 版</a></strong>　·　<strong><a href="downloads/PortLamp-Windows.zip?raw=true">下载 Windows 版</a></strong>　·　<a href="downloads/SHA256SUMS.txt">校验值</a>　·　<a href="README.en.md">English</a></p>
+  <p><strong><a href="https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-macOS-Universal.zip">下载 macOS 版</a></strong>　·　<strong><a href="https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-Windows.zip">下载 Windows 版</a></strong>　·　<a href="downloads/SHA256SUMS.txt">校验值</a>　·　<a href="README.en.md">English</a></p>
 </div>
 
 PortLamp 把电脑上仍在运行的网页预览、开发服务器和本地看板列在一起。你可以按项目名称或端口找到它们、重新打开网页，或在确认测试已经结束后停止受支持的预览进程。**不需要注册，不用接入项目，也不用让 PortLamp 帮你启动服务。**
@@ -17,8 +17,8 @@ PortLamp 把电脑上仍在运行的网页预览、开发服务器和本地看�
 
 | 系统 | 下载 | 启动方法 |
 | --- | --- | --- |
-| macOS 14 或更新版本，Intel 与 Apple 芯片 | [PortLamp-macOS-Universal.zip](downloads/PortLamp-macOS-Universal.zip?raw=true) | 解压，把 `PortLamp.app` 拖进「应用程序」，双击打开 |
-| Windows 10 / 11，.NET Framework 4.8 或更新的 4.x 版本 | [PortLamp-Windows.zip](downloads/PortLamp-Windows.zip?raw=true) | 右键「全部解压」，打开文件夹，双击 `PortLamp.exe` |
+| macOS 14 或更新版本，Intel 与 Apple 芯片 | [PortLamp-macOS-Universal.zip](https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-macOS-Universal.zip) | 解压，把 `PortLamp.app` 拖进「应用程序」，双击打开 |
+| Windows 10 / 11，.NET Framework 4.8 或更新的 4.x 版本 | [PortLamp-Windows.zip](https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-Windows.zip) | 右键「全部解压」，打开文件夹，双击 `PortLamp.exe` |
 
 如果下载没有开始，可进入 [下载目录](downloads) 选择 ZIP，再点 **Download raw file**。Windows 提示缺少运行库时，请从 [微软官网](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net48) 下载运行时。使用客户端不需要安装 Node.js、Python 或编译工具。
 
@@ -88,6 +88,6 @@ py -m http.server 8760 --bind 127.0.0.1
 
 扫描在本机完成。为识别服务，PortLamp 读取监听端口、进程信息及部分开发运行时的启动参数。它不保存完整命令行、不上传进程清单、不开新监听端口。只有用户选择「打开」时才交给默认浏览器访问页面。
 
-[构建与验证记录](docs/BUILD.md) · [反馈问题](https://github.com/limingyank-H/PortCat/issues) · [MIT 许可证](LICENSE)
+[构建与验证记录](docs/BUILD.md) · [反馈问题](https://github.com/limingyank-H/PortLamp/issues) · [MIT 许可证](LICENSE)
 
 反馈时请附系统版本、启动工具、预期行为和实际表现。请先遮盖项目名、真实目录、账号、密钥和客户信息。

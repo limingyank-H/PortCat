@@ -2,7 +2,7 @@
 
 # PortLamp
 
-[中文说明](README.md) · [macOS download](downloads/PortLamp-macOS-Universal.zip?raw=true) · [Windows download](downloads/PortLamp-Windows.zip?raw=true) · [SHA-256](downloads/SHA256SUMS.txt)
+[中文说明](README.md) · [macOS download](https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-macOS-Universal.zip) · [Windows download](https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-Windows.zip) · [SHA-256](downloads/SHA256SUMS.txt)
 
 A small local utility for finding development servers that are still running after you close the browser. The UI is in Simplified Chinese. Public beta, v0.2.0.
 
@@ -23,4 +23,4 @@ The Mac build uses an ad-hoc signature and is not notarized. The Windows build h
 
 PortLamp reads local process metadata and examines arguments of selected development runtimes. It does not upload inventories, store full command lines, start a listener or probe each port. Plain HTML files, remote services, other users, UDP, Unix domain sockets and some containers are outside its scope.
 
-[Report an issue](https://github.com/limingyank-H/PortCat/issues) after redacting private paths and command arguments. [MIT](LICENSE).
+[Report an issue](https://github.com/limingyank-H/PortLamp/issues) after redacting private paths and command arguments. [MIT](LICENSE).
