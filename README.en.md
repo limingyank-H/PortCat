@@ -2,7 +2,7 @@
 
 # PortLamp
 
-[中文说明](README.md) · [macOS download](https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-macOS-Universal.zip) · [Windows download](https://github.com/limingyank-H/PortLamp/raw/refs/heads/main/downloads/PortLamp-Windows.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+[中文说明](README.md) · [macOS download](https://github.com/limingyank-H/PortLamp/releases/download/v0.2.0/PortLamp-macOS-Universal.zip) · [Windows download](https://github.com/limingyank-H/PortLamp/releases/download/v0.2.0/PortLamp-Windows.zip) · [SHA-256](https://github.com/limingyank-H/PortLamp/releases/download/v0.2.0/SHA256SUMS.txt)
 
 A small local utility for finding development servers that are still running after you close the browser. The UI is in Simplified Chinese. Public beta, v0.2.0.
 
