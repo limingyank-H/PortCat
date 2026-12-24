@@ -18,7 +18,7 @@ func iconPNG(_ size:Int) -> Data {
     NSGraphicsContext.current = context
     context.imageInterpolation = .high
     let px = CGFloat(size)
-    let edge = (px * (size <= 32 ? 0.92 : 0.88)).rounded()
+    let edge = (px * (size <= 32 ? 0.98 : 0.94)).rounded()
     let margin = (px - edge) * 0.5
     let shadow = NSShadow()
     shadow.shadowColor = NSColor.black.withAlphaComponent(0.20)

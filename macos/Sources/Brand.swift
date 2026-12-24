@@ -18,28 +18,35 @@ struct BrandIcon: View {
     }
 }
 
-// A template image has just one ink color. AppKit picks that color for the
-// underlying desktop and for pressed / selected states. Keep the visor open.
+// Keep the open handle, sloping cap and two rays readable at menu-bar size.
 enum StatusGlyph {
-    static func cat() -> NSImage {
-        let image = NSImage(size:NSSize(width:18,height:18),flipped:true) { _ in
-            let cat = NSBezierPath()
-            cat.move(to:NSPoint(x:1.35,y:8.1))
-            cat.curve(to:.init(x:1.65,y:2.1),controlPoint1:.init(x:1.05,y:6.2),controlPoint2:.init(x:0.82,y:3.1))
-            cat.curve(to:.init(x:6.65,y:4.1),controlPoint1:.init(x:2.46,y:1.03),controlPoint2:.init(x:4.87,y:2.58))
-            cat.curve(to:.init(x:11.35,y:4.1),controlPoint1:.init(x:8.18,y:3.72),controlPoint2:.init(x:9.82,y:3.72))
-            cat.curve(to:.init(x:16.35,y:2.1),controlPoint1:.init(x:13.13,y:2.58),controlPoint2:.init(x:15.54,y:1.03))
-            cat.curve(to:.init(x:16.65,y:8.1),controlPoint1:.init(x:17.18,y:3.1),controlPoint2:.init(x:16.95,y:6.2))
-            cat.curve(to:.init(x:9,y:16.3),controlPoint1:.init(x:18.18,y:13.05),controlPoint2:.init(x:14.30,y:16.3))
-            cat.curve(to:.init(x:1.35,y:8.1),controlPoint1:.init(x:3.70,y:16.3),controlPoint2:.init(x:-0.18,y:13.05))
-            cat.close()
-            cat.appendRoundedRect(.init(x:2.55,y:7.2,width:12.90,height:6.3),xRadius:3.15,yRadius:3.15)
-            for x:CGFloat in [5.50,10.50] {
-                cat.appendRoundedRect(.init(x:x,y:8.55,width:2,height:3.6),xRadius:1,yRadius:1)
-            }
-            cat.windingRule = .evenOdd
+    static func lantern() -> NSImage {
+        let image = NSImage(size: NSSize(width:18,height:18),flipped:true) { _ in
             NSColor.black.setFill()
-            cat.fill()
+            NSColor.black.setStroke()
+            let handle = NSBezierPath()
+            handle.move(to:.init(x:6,y:5))
+            handle.curve(to:.init(x:12,y:5),controlPoint1:.init(x:6,y:0),controlPoint2:.init(x:12,y:0))
+            handle.lineWidth = 1.55
+            handle.stroke()
+            let cap = NSBezierPath()
+            cap.move(to:.init(x:2.75,y:6.5))
+            cap.line(to:.init(x:6,y:4))
+            cap.line(to:.init(x:12,y:4))
+            cap.line(to:.init(x:15.25,y:6.5))
+            cap.close()
+            cap.lineWidth = 1
+            cap.lineJoinStyle = .round
+            cap.fill()
+            cap.stroke()
+            let frame = NSBezierPath(roundedRect:.init(x:4,y:6,width:10,height:10.75),xRadius:1.85,yRadius:1.85)
+            frame.appendRoundedRect(.init(x:5.6,y:7.1,width:6.8,height:6),xRadius:1.25,yRadius:1.25)
+            frame.appendOval(in:.init(x:8.1,y:14,width:1.8,height:1.8))
+            frame.windingRule = .evenOdd
+            frame.fill()
+            for x in [CGFloat(0.5),14.8] {
+                NSBezierPath(roundedRect:.init(x:x,y:9.35,width:2.7,height:1.5),xRadius:0.75,yRadius:0.75).fill()
+            }
             return true
         }
         image.isTemplate = true

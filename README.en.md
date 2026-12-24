@@ -4,7 +4,7 @@
 
 [中文说明](README.md) · [macOS download](https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-macOS-Universal.zip) · [Windows download](https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-Windows.zip) · [SHA-256](downloads/SHA256SUMS.txt)
 
-A small local utility for finding development servers that are still running after you close the browser. The UI is in Simplified Chinese. This is the first public beta, v0.1.0.
+A small local utility for finding development servers that are still running after you close the browser. The UI is in Simplified Chinese. This is the public beta, v0.1.1.
 
 ## Install
 

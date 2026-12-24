@@ -27,7 +27,7 @@ enum DemoCapture {
             sample("周末咖啡馆","node",["node_modules/vite/bin/vite.js"],5173,677,73.5),
             sample("数据仪表盘","Python",["-m","streamlit","run","app.py"],8501,151,142.7),
             sample("Portfolio","Python",["-m","http.server","--bind","127.0.0.1"],8080,97,17.8),
-            sample("订单接口 Demo","Python",["-m","uvicorn","main:app"],8000,42,58.2),
+            sample("订单查询","Python",["-m","uvicorn","main:app"],8000,42,58.2),
             sample("产品帮助中心","node",["node_modules/vite/bin/vite.js","preview"],4173,6,49.3)
         ]
         state.lastUpdate=Date()

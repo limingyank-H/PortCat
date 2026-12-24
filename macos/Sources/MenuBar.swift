@@ -19,7 +19,7 @@ final class ServiceMenuBar: NSObject, NSPopoverDelegate {
         super.init()
         item.autosaveName = "PortCatCounter"
         if let button = item.button {
-            button.image = StatusGlyph.cat()
+            button.image = StatusGlyph.lantern()
             button.imagePosition = .imageLeading
             button.imageScaling = .scaleNone
             button.font = NSFont.monospacedDigitSystemFont(ofSize:13,weight:.medium)

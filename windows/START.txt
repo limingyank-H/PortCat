@@ -1,4 +1,4 @@
-PortCat 0.1.0 · Windows 公开测试版
+PortCat 0.1.1 · Windows 公开测试版
 
 1. 使用 Windows 10 或 11，需 .NET Framework 4.8 或更高的 4.x 版本。全部解压后双击 PortCat.exe，无需管理员权限。
 2. 搜索名称、端口或 PID，双击行打开网页或查看详情。没有识别到的服务可到「其他监听」查找。

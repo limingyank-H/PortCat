@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/PortCat.png" width="104" alt="PortCat 猫咪图标">
+  <img src="assets/PortCat.png" width="104" alt="PortCat 提灯图标">
   <h1>PortCat · 本机服务管家</h1>
   <p>关掉浏览器之后，还有哪些 Demo 在跑？</p>
   <p><strong><a href="https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-macOS-Universal.zip">下载 macOS 版</a></strong>　·　<strong><a href="https://github.com/limingyank-H/PortCat/raw/refs/heads/main/downloads/PortCat-Windows.zip">下载 Windows 版</a></strong>　·　<a href="downloads/SHA256SUMS.txt">校验值</a>　·　<a href="README.en.md">English</a></p>
@@ -13,7 +13,7 @@ PortCat 把电脑上仍在运行的网页预览、开发服务器和本地看板
 
 ## 下载安装
 
-**v0.1.0 公开测试版**　直接下载下表中的 ZIP 即可。GitHub 的「Code → Download ZIP」包含整个项目源码。
+**v0.1.1 公开测试版**　直接下载下表中的 ZIP 即可。GitHub 的「Code → Download ZIP」包含整个项目源码。
 
 | 系统 | 下载 | 启动方法 |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ PortCat 把电脑上仍在运行的网页预览、开发服务器和本地看板
 
 <img align="right" width="314" src="docs/images/menu.png" alt="macOS 快捷面板，使用示例数据">
 
-**Mac**　点屏幕右上角的小猫，直接打开网页、复制地址或停止服务。右键可刷新、复制列表和退出。主窗口按 `⌘F` 搜索，`⌘R` 刷新，`⌘W` 收起，`⌘Q` 退出。
+**Mac**　点屏幕右上角的小灯，直接打开网页、复制地址或停止服务。右键可刷新、复制列表和退出。主窗口按 `⌘F` 搜索，`⌘R` 刷新，`⌘W` 收起，`⌘Q` 退出。
 
 **Windows**　在任务栏右侧找数字图标。看不到时点展开箭头。左键展开服务，选择服务查看操作。右键可刷新、复制列表和退出。在主窗口按 `Ctrl+F` 搜索，`F5` 刷新，`Ctrl+Q` 退出。双击一行可打开网页或查看详情。
 
